@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/rakatain-website/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="رفيقك اليومي مع القرآن والصلاة">
+  <meta name="theme-color" content="#22564C">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; media-src 'self' blob: https:; connect-src 'self' https: wss:; worker-src 'self' blob:; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ركعتين">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <title>ركعتين</title>
+  <link rel="preload" href="daily.json" as="fetch" crossorigin="anonymous">
+  <link rel="preload" href="main.dart.js" as="script">
+  <link rel="preload" href="assets/assets/content/quran.json" as="fetch" crossorigin="anonymous">
+  <style>
+    html, body { margin: 0; height: 100%; background: #FAF6EE; }
+    #splash {
+      position: fixed; inset: 0; z-index: 10; background: #FAF6EE;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+      transition: opacity .6s ease;
+    }
+    #splash.done { opacity: 0; pointer-events: none; transition-delay: .15s; }
+    #splash.done > * { opacity: 0 !important; transition: opacity .15s ease; }
+    @font-face {
+      font-family: "Rakatain Quran";
+      src: url("assets/assets/fonts/AmiriQuran-Regular.ttf") format("truetype");
+      font-display: swap;
+    }
+    #splash img { width: 84px; height: 84px; border-radius: 22px; }
+    #splash p {
+      margin: 0; padding: 0 32px; text-align: center; color: #2E2720; opacity: 0; transition: opacity .5s ease;
+      font: 22px/2 "Geeza Pro", "Noto Naskh Arabic", "Traditional Arabic", serif;
+    }
+    #splash p.quran { font-family: "Rakatain Quran", "Geeza Pro", "Noto Naskh Arabic", serif; font-size: 24px; }
+    #splash p.shown { opacity: 1; }
+    #splash small { color: #766F60; font: 13px system-ui, sans-serif; }
+    #splash .bar { width: 120px; height: 3px; border-radius: 3px; background: #E9DFCD; overflow: hidden; }
+    #splash .bar i {
+      display: block; width: 40%; height: 100%; border-radius: 3px; background: #22564C;
+      animation: slide 1.2s ease-in-out infinite;
+    }
+    @keyframes slide { from { transform: translateX(160%); } to { transform: translateX(-260%); } }
+    @media (prefers-reduced-motion: reduce) { #splash .bar i { animation: none; width: 100%; } }
+  </style>
+</head>
+<body>
+  <div id="splash" role="status" aria-label="جاري التحميل">
+    <img src="icons/Icon-192.png" alt="">
+    <p id="verse"></p>
+    <small id="ref"></small>
+    <div class="bar"><i></i></div>
+  </div>
+  <script>
+    (function () {
+      // One line per visit, kept for the whole wait. A saved counter walks the
+      // list in order, so hundreds of visits pass before any line comes back.
+      var verse = document.getElementById('verse');
+      var ref = document.getElementById('ref');
+      var splash = document.getElementById('splash');
+      var key = 'rakatain.dailyLine';
+      var start = Date.now();
+      var shownAt = 0;
+      var readFor = 0;
+      var ready = false;
+      var closed = false;
+
+      function close() {
+        if (closed || !splash) return;
+        closed = true;
+        splash.classList.add('done');
+        setTimeout(function () { splash.remove(); }, 650);
+      }
+
+      // The app may be ready in a blink; the line still gets enough time to be
+      // read: longer lines stay longer. A tap skips the wait.
+      function maybeClose() {
+        if (!ready) return;
+        if (!shownAt) {
+          if (Date.now() - start < 900) return void setTimeout(maybeClose, 120);
+          return close();
+        }
+        var left = shownAt + readFor - Date.now();
+        if (left > 0) return void setTimeout(close, left);
+        close();
+      }
+
+      fetch('daily.json').then(function (r) { return r.json(); }).then(function (lines) {
+        var i = 0;
+        try { i = parseInt(localStorage.getItem(key) || '', 10); } catch (e) {}
+        if (isNaN(i)) i = Math.floor(Math.random() * lines.length);
+        var line = lines[i % lines.length];
+        try { localStorage.setItem(key, String((i + 1) % lines.length)); } catch (e) {}
+        verse.textContent = line.t;
+        verse.className = line.k === 'q' ? 'quran' : '';
+        ref.textContent = line.r;
+        readFor = Math.min(3800, 1600 + line.t.length * 30);
+        requestAnimationFrame(function () { verse.classList.add('shown'); shownAt = Date.now(); });
+      }).catch(function () {});
+
+      if (splash) splash.addEventListener('click', close);
+      window.addEventListener('flutter-first-frame', function () { ready = true; maybeClose(); });
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

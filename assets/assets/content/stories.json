@@ -1,0 +1,462 @@
+[
+ {
+  "key": "yusuf",
+  "title": "نبي الله يوسف عليه السلام",
+  "refs": [
+   [
+    12,
+    4,
+    101
+   ]
+  ],
+  "minutes": 25,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "yunus",
+  "title": "نبي الله يونس عليه السلام",
+  "refs": [
+   [
+    37,
+    139,
+    148
+   ],
+   [
+    21,
+    87,
+    88
+   ]
+  ],
+  "minutes": 7,
+  "cat": "prophets",
+  "kidLine": "نادى ربنا وهو في الظلمات، وربنا نجاه."
+ },
+ {
+  "key": "nuh",
+  "title": "نبي الله نوح عليه السلام",
+  "refs": [
+   [
+    11,
+    25,
+    48
+   ]
+  ],
+  "minutes": 12,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "ayyub",
+  "title": "نبي الله أيوب عليه السلام",
+  "refs": [
+   [
+    21,
+    83,
+    84
+   ],
+   [
+    38,
+    41,
+    44
+   ]
+  ],
+  "minutes": 5,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "ibrahim",
+  "title": "نبي الله إبراهيم عليه السلام",
+  "refs": [
+   [
+    21,
+    51,
+    70
+   ]
+  ],
+  "minutes": 8,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "musa",
+  "title": "نبي الله موسى عليه السلام",
+  "refs": [
+   [
+    28,
+    3,
+    28
+   ]
+  ],
+  "minutes": 15,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "maryam",
+  "title": "مريم عليها السلام",
+  "refs": [
+   [
+    3,
+    42,
+    47
+   ],
+   [
+    19,
+    16,
+    34
+   ]
+  ],
+  "minutes": 12,
+  "cat": "women",
+  "kidLine": null
+ },
+ {
+  "key": "asiya",
+  "title": "امرأة فرعون",
+  "refs": [
+   [
+    66,
+    11,
+    11
+   ],
+   [
+    28,
+    9,
+    9
+   ]
+  ],
+  "minutes": 8,
+  "cat": "women",
+  "kidLine": null
+ },
+ {
+  "key": "ummMusa",
+  "title": "أم موسى وأخته",
+  "refs": [
+   [
+    28,
+    7,
+    13
+   ]
+  ],
+  "minutes": 9,
+  "cat": "women",
+  "kidLine": null
+ },
+ {
+  "key": "saba",
+  "title": "ملكة سبأ",
+  "refs": [
+   [
+    27,
+    22,
+    44
+   ]
+  ],
+  "minutes": 11,
+  "cat": "women",
+  "kidLine": null
+ },
+ {
+  "key": "madyan",
+  "title": "ابنتا شيخ مدين",
+  "refs": [
+   [
+    28,
+    23,
+    28
+   ]
+  ],
+  "minutes": 7,
+  "cat": "women",
+  "kidLine": null
+ },
+ {
+  "key": "naml",
+  "title": "النملة",
+  "refs": [
+   [
+    27,
+    18,
+    19
+   ]
+  ],
+  "minutes": 3,
+  "cat": "animals",
+  "kidLine": "خافت على صحابها، وسيدنا سليمان ابتسم. نسمعها؟"
+ },
+ {
+  "key": "hudhud",
+  "title": "الهدهد",
+  "refs": [
+   [
+    27,
+    20,
+    28
+   ]
+  ],
+  "minutes": 5,
+  "cat": "animals",
+  "kidLine": "جاب خبر من بعيد لسيدنا سليمان. نسمعها؟"
+ },
+ {
+  "key": "hut",
+  "title": "الحوت",
+  "refs": [
+   [
+    37,
+    139,
+    148
+   ]
+  ],
+  "minutes": 5,
+  "cat": "animals",
+  "kidLine": "ربنا أنقذ سيدنا يونس من بطنه. نسمعها؟"
+ },
+ {
+  "key": "kalb",
+  "title": "كلب الكهف",
+  "refs": [
+   [
+    18,
+    18,
+    22
+   ]
+  ],
+  "minutes": 4,
+  "cat": "animals",
+  "kidLine": "كان مع الفتية في الكهف. نسمعها؟"
+ },
+ {
+  "key": "ghurab",
+  "title": "الغراب",
+  "refs": [
+   [
+    5,
+    31,
+    31
+   ]
+  ],
+  "minutes": 2,
+  "cat": "animals",
+  "kidLine": "علم ابن آدم يعمل إيه. نسمعها؟"
+ },
+ {
+  "key": "naqa",
+  "title": "الناقة",
+  "refs": [
+   [
+    91,
+    11,
+    15
+   ]
+  ],
+  "minutes": 3,
+  "cat": "animals",
+  "kidLine": "ناقة سيدنا صالح. نسمعها؟"
+ },
+ {
+  "key": "adam",
+  "title": "نبي الله آدم عليه السلام",
+  "refs": [
+   [
+    2,
+    30,
+    37
+   ],
+   [
+    7,
+    19,
+    25
+   ]
+  ],
+  "minutes": 5,
+  "cat": "prophets",
+  "kidLine": "غلط ورجع لربنا، فتاب عليه."
+ },
+ {
+  "key": "idris",
+  "title": "نبي الله إدريس عليه السلام",
+  "refs": [
+   [
+    19,
+    56,
+    57
+   ]
+  ],
+  "minutes": 2,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "hud",
+  "title": "نبي الله هود عليه السلام",
+  "refs": [
+   [
+    11,
+    50,
+    60
+   ]
+  ],
+  "minutes": 4,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "salih",
+  "title": "نبي الله صالح عليه السلام",
+  "refs": [
+   [
+    11,
+    61,
+    68
+   ]
+  ],
+  "minutes": 3,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "lut",
+  "title": "نبي الله لوط عليه السلام",
+  "refs": [
+   [
+    11,
+    77,
+    83
+   ]
+  ],
+  "minutes": 2,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "ismail",
+  "title": "نبي الله إسماعيل عليه السلام",
+  "refs": [
+   [
+    37,
+    100,
+    111
+   ],
+   [
+    2,
+    127,
+    129
+   ]
+  ],
+  "minutes": 3,
+  "cat": "prophets",
+  "kidLine": "ساعد أبوه يبني الكعبة."
+ },
+ {
+  "key": "shuayb",
+  "title": "نبي الله شعيب عليه السلام",
+  "refs": [
+   [
+    11,
+    84,
+    95
+   ]
+  ],
+  "minutes": 5,
+  "cat": "prophets",
+  "kidLine": "قال لقومه: ما تغشوش في الميزان."
+ },
+ {
+  "key": "dawud",
+  "title": "نبي الله داود عليه السلام",
+  "refs": [
+   [
+    38,
+    17,
+    26
+   ]
+  ],
+  "minutes": 3,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "sulayman",
+  "title": "نبي الله سليمان عليه السلام",
+  "refs": [
+   [
+    27,
+    15,
+    44
+   ]
+  ],
+  "minutes": 9,
+  "cat": "prophets",
+  "kidLine": "كان بيفهم كلام النمل والطير."
+ },
+ {
+  "key": "zakariya",
+  "title": "نبي الله زكريا عليه السلام",
+  "refs": [
+   [
+    19,
+    2,
+    11
+   ]
+  ],
+  "minutes": 2,
+  "cat": "prophets",
+  "kidLine": "دعا ربنا بصوت واطي، وربنا استجاب."
+ },
+ {
+  "key": "yahya",
+  "title": "نبي الله يحيى عليه السلام",
+  "refs": [
+   [
+    19,
+    12,
+    15
+   ]
+  ],
+  "minutes": 2,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "isa",
+  "title": "نبي الله عيسى عليه السلام",
+  "refs": [
+   [
+    3,
+    45,
+    51
+   ]
+  ],
+  "minutes": 3,
+  "cat": "prophets",
+  "kidLine": null
+ },
+ {
+  "key": "muhammad",
+  "title": "خاتم النبيين محمد صلى الله عليه وسلم",
+  "refs": [
+   [
+    33,
+    40,
+    40
+   ],
+   [
+    21,
+    107,
+    107
+   ],
+   [
+    68,
+    4,
+    4
+   ]
+  ],
+  "minutes": 2,
+  "cat": "prophets",
+  "kidLine": "رحمة للعالمين."
+ }
+]

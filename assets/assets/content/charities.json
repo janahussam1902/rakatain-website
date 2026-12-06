@@ -1,0 +1,25 @@
+{
+ "reviewed": "2026-12",
+ "bodies": [
+  {
+   "name": "بيت الزكاة والصدقات المصري",
+   "category": "زكاة وصدقات عامة، تحت إشراف شيخ الأزهر",
+   "url": "https://baitzakat.org.eg"
+  },
+  {
+   "name": "مؤسسة مصر الخير",
+   "category": "تكافل وتعليم وصحة",
+   "url": "https://mekeg.org"
+  },
+  {
+   "name": "الهلال الأحمر المصري",
+   "category": "إغاثة وإسعاف",
+   "url": "https://www.egyptianrc.org"
+  },
+  {
+   "name": "مستشفى سرطان الأطفال 57357",
+   "category": "علاج الأطفال مجانًا",
+   "url": "https://www.57357.org"
+  }
+ ]
+}
